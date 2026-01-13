@@ -1,5 +1,6 @@
 
 import React, { useState, useMemo } from 'react';
+import { SpeedInsights } from '@vercel/speed-insights/react';
 import Navbar from './components/Navbar';
 import ProductCard from './components/ProductCard';
 import ProductDetail from './components/ProductDetail';
@@ -41,6 +42,7 @@ const App: React.FC = () => {
           if (tab === 'home') setSelectedProduct(null);
         }}
       />
+      <SpeedInsights />
 
       <main className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-8">
         {activeTab === 'home' && (
